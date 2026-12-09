@@ -2,6 +2,10 @@
 
 # Laravel Go FAQ
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-faq?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-faq/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-faq/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-faq/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-faq?style=flat-square)](LICENSE.md)
+
 Translatable FAQs for [Laravel for Go](https://go.laravel.com):
 
 - `faq_categories`: translatable name, unique slug, order, active flag;
